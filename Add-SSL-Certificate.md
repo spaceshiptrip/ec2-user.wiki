@@ -36,7 +36,7 @@
 1. If it still doesn't work, you need to redo the certificate with `openssl`
 1. Create a new CSR and Key with the following command on your server:
    ```
-                openssl req -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr
+   openssl req -new -newkey rsa:2048 -nodes -keyout server.key -out server.csr
    ```
    Then log into Godaddy, go to SSL Certificates, select your cert and choose to 'rekey & manage'. There will be a few options, expand 'rekey certificate' and paste the contents of 'server.csr' into the field requesting for a CSR. Click 'Save' then scroll to the bottom of page and click submit all changes.
 
